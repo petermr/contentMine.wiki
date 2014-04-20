@@ -1,0 +1,2 @@
+All software is F/LOSS. As far as possible we build on existing libraries and make sure our own software is re-usable. There's a lot! It's in continual development but we are able to demonstrate than all components work on certain systems, so that all the critical algorithms and designs have been solved. This means it's a question of scale, and well-suited for volunteer contributions - if any of you want to get involved it will be great and greatly speed up the process.
+
