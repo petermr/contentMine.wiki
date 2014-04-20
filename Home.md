@@ -1,7 +1,7 @@
 What is The ContentMine?
 ========================
 
-A project, supported by a [[Shuttleworth]] Fellowship to [PMR|Peter Murray-Rust] to:
+A project, supported by a [[Shuttleworth]] Fellowship to [PMR][Peter Murray-Rust] to:
 * extract 100 million facts from the scientific literature
 * create a resource of F/LOSS content-mining tools
 * create an Open community of content miners
