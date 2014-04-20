@@ -8,5 +8,5 @@ A project to:
 
 See slides at http://www.slideshare.net/petermurrayrust/the-content-mine-presented-at-uksg
 
-[[Who we are]]
-[[ContentMining|ContentMining]]?
+* [[Who we are]]
+* what is [[ContentMining]]?
