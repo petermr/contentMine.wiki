@@ -1,1 +1,1 @@
-Welcome to the contentMine wiki!
+[[The Content Mine]]
