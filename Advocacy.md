@@ -5,4 +5,5 @@ Many of us have promoted and argued the case for Content-Mining. This includes:
 * Blogging and Tweeting
 * Visiting and speaking at Universities and conferences
 * Working with volunteer groups (Mozilla, Wikipedia)
+* Freedom of Information requests
 
