@@ -10,3 +10,5 @@ See slides at http://www.slideshare.net/petermurrayrust/the-content-mine-present
 
 * [[Who we are]]
 * what is [[ContentMining]]?
+
+You can [[CONTRIBUTE]].
