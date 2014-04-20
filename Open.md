@@ -14,4 +14,7 @@ The key features of openness are:
 
 **Universal participation**: everyone must be able to use, reuse and redistribute — there should be no discrimination against fields of endeavour or against persons or groups. For example, ‘non-commercial’ restrictions that would prevent ‘commercial’ use, or restrictions of use for certain purposes (e.g. only in education), are not allowed.
 
-_**ALL INFORMATION EXTRACTED BY THE CONTEWNT MINE IS OPEN**_
+_**ALL INFORMATION EXTRACTED BY THE CONTENT MINE IS OPEN**_
+
+All [[Facts]] are Open. Our [[Metadata]] is Open. Our [[Code]] is Open.
+  
