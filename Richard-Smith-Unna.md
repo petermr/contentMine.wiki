@@ -1,0 +1,1 @@
+Richard is a biology graduate of UWE, has worked at Kew and is in the second year of hid PhD at Cambridge. He develops software for many purposes and has recently founded http://solvers.io
