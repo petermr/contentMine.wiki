@@ -1,0 +1,1 @@
+Ross is a graduate of Imperial College and got a PhD from the University of Bath this year. He's now working on the BBSRC-funded [[PlUTo]] project to extract phylogenetic trees front he scientific literature.
