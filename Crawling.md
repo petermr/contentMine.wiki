@@ -20,4 +20,9 @@ For example we have created a [hierarchical table for crystallographic data in C
 
 * **Donated/archived lists of identifiers or resources**. A number of authorities [[PMC]],[[EuropePMC]], [[arXiv]], publish lists of article metadata. This is robust but does not normally cover all domains (they are all selective as to disciplines covered). These authorities allow the metadata to be re-used but may have technical restrictions on when and how it can be accessed. Note that re-using commercial services such as CrossRef or Mendeley without permission may breach laws.
 
+### Per-journal  crawling
+Every publisher uses different ways of publishing on the web - [[Landing page]]s vary hugely, often Javascript is used to load HTML in sequential chunks, and there is often much material irrelevant to the machine (e.g. adverts). Each variant will require a separate crawler. 
+
+The [```wget``` command](http://en.wikipedia.org/wiki/Wget) (which follows every link on a site recursively) is NOT recommended for article crawling. We have written a general crawling framework (https://bitbucket.org/petermr/crawler) which abstracts the crawling process (and also the [Scraped][Scraping] material). We hope that with some journals is is possible to configure a crawler without amending the code.
+
 There is great potential here for the community to [[CONTRIBUTE]] towards an [[Open Bibliography]].
