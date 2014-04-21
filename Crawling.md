@@ -23,6 +23,6 @@ For example we have created a [hierarchical table for crystallographic data in C
 ### Per-journal  crawling
 Every publisher uses different ways of publishing on the web - [[Landing page]]s vary hugely, often Javascript is used to load HTML in sequential chunks, and there is often much material irrelevant to the machine (e.g. adverts). Each variant will require a separate crawler. 
 
-The [```wget``` command](http://en.wikipedia.org/wiki/Wget) (which follows every link on a site recursively) is NOT recommended for article crawling. We have written a general crawling framework (https://bitbucket.org/petermr/crawler) which abstracts the crawling process (and also the [[Scraping | Scraped]] material). We hope that with some journals is is possible to configure a crawler without amending the code.
+The [```wget``` command](http://en.wikipedia.org/wiki/Wget) (which follows every link on a site recursively) is NOT recommended for article crawling. We have written a general crawling framework (https://bitbucket.org/petermr/crawler) which abstracts the crawling process (and also the [[Scraped | Scraping]] material). We hope that with some journals is is possible to configure a crawler without amending the code.
 
 There is great potential here for the community to [[CONTRIBUTE]] towards an [[Open Bibliography]].
