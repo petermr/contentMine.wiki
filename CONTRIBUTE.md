@@ -13,3 +13,5 @@ If you know Wikipedia, for example, you'll know how many individuals can share t
 * **Blogging** about Content Mining and keeping us informed.
 * **Lobbying for Copyright Reform**. The UK has recently reformed copyright [[Hargreaves]]. Lobby Europe, US, etc, to formally allow mining in your jurisdiction. 
 * **Community events**. Content mining is great for both online and real-life workshops, hackathons, etc. We'll help you.
+
+and, of course, if you want to hack code we have lots of bite-sized chunks in (for example) [[Crawling]], [[Scraping]] and [[Visitors]]
