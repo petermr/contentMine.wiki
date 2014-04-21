@@ -1,0 +1,1 @@
+PPV: A [[Reader]] has to pay to read an [[Article]], often for a limited period (e.g. 1 or 2 days). This is enforced by a [[Paywall]]. PPV often gives the reader no rights other than to view a screen (e.g. they may not be able to print it or store it on disk).
