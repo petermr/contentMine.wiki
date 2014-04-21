@@ -7,4 +7,4 @@ Full [[Open]] re-use means that a document (text, images, tables, bibliography, 
 * transformed into other representations (e.g. chemical structures)
 * transformed into a visual representation
 * combined with other objects
-* rendered as speech for [[Blind and Visually]] Impaired humans.
+* rendered as speech for [[Blind and Visually Impaired]] humans.
