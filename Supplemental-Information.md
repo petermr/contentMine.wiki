@@ -16,8 +16,8 @@ SI can take many forms. Sometimes it is metadata (such as a very large list of a
 There are no general standards for SI, although some journals may require specific formats (such as the Int. Union of Crystallography's CIF file). The problem is roughly divided into [[Syntax]] and [[Semantics]] (both are poorly supported).
 
 ###Syntax
-The commonest syntaxes are:
+The commonest [[Syntax]]es are:
 * ```*.txt``` Plain text (hopefully ASCII or Unicode). There is no specific format. 
 * ```*.doc``` [[DOC]] or DOCX (the XML equivalent). Although this is formally an international Standard in practice these are often Microsoft-specific. Running text (and possibly XML) can normally be extracted from DOC files but it can have an arbitrary [[Structure]] as it is usually created by hand-editing.
-* ```*.csv``` [[CSV]] for tables. This is a 
-
+* ```*.csv``` [[CSV]] for tables. "Comma-Separated Values" is a very common format, but without a clear standard and so difficult to write a general parser. 
+* ```*.xls``` [[Excel]]. A spreadsheet format from Microsoft which may include MS-specific components. A complete Excel document may be very complex with multiple worksheets and executable code. 
