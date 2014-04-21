@@ -1,0 +1,1 @@
+A [[Manuscript]] which is provided by the [[Author]] before being submitted to a [[Publisher]]
