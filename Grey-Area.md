@@ -1,0 +1,1 @@
+Many areas of law and practice in Digital Property are unclear. There is often little or no case law and interpretations can vary widely between jurisdictions. We expect that some of our assertions of [[Open]]ness may be challenged. 
