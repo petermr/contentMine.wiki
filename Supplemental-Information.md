@@ -18,7 +18,7 @@ There are no general standards for SI, although some journals may require specif
 ###Syntax
 The commonest [[Syntax]]es are:
 * ```*.txt``` Plain text (hopefully ASCII or Unicode). There is no specific format. 
-* ```*.doc``` [[DOC]] or DOCX (the XML equivalent). Although this is formally an international Standard in practice these are often Microsoft-specific. Running text (and possibly XML) can normally be extracted from DOC files but it can have an arbitrary [[Structure]] as it is usually created by hand-editing.
+* ```*.doc``` [[DOC]] or DOCX (the XML equivalent). Although this is formally an international Standard in practice these are often Microsoft-specific. Running text (and possibly XML) can normally be extracted from DOC files but it can have an arbitrary [[Document Structure]] as it is usually created by hand-editing.
 * ```*.csv``` [[CSV]] for tables. "Comma-Separated Values" is a very common format, but without a clear standard and so difficult to write a general parser. 
 * ```*.xls``` [[Excel]]. A spreadsheet format from Microsoft which may include MS-specific components. A complete Excel document may be very complex with multiple worksheets and executable code. 
 * ```*.pdf``` [[PDF]]. This can be almost anything. It is widely used for "publishing" data , calculations, instrumental output, etc. which are largely destroyed for machine understandability.
