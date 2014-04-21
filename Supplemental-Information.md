@@ -21,3 +21,5 @@ The commonest [[Syntax]]es are:
 * ```*.doc``` [[DOC]] or DOCX (the XML equivalent). Although this is formally an international Standard in practice these are often Microsoft-specific. Running text (and possibly XML) can normally be extracted from DOC files but it can have an arbitrary [[Structure]] as it is usually created by hand-editing.
 * ```*.csv``` [[CSV]] for tables. "Comma-Separated Values" is a very common format, but without a clear standard and so difficult to write a general parser. 
 * ```*.xls``` [[Excel]]. A spreadsheet format from Microsoft which may include MS-specific components. A complete Excel document may be very complex with multiple worksheets and executable code. 
+* ```*.pdf``` [[PDF]]. This can be almost anything. It is widely used for "publishing" data , calculations, instrumental output, etc. which are largely destroyed for machine understandability.
+* ```*.cif``` [[CIF]]. The crystallographic information file, a rare example of an excellent semantic approach to capturing scientific information.
