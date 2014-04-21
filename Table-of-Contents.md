@@ -1,0 +1,1 @@
+A list of the items in a [[Document]] or collection of documents. Common in [[Thesis]], sometimes found on a per-article basis. A common method of navigating a [[Publisher]]'s website 
