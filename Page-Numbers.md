@@ -1,0 +1,1 @@
+Traditionally print [[Journal]]s were numbered but with HTML and online [[Articles]] the page numbers are unnecessary for navigation. They are still used by some [[Publisher]]s, some of whom quote them as examples of added value. Page numbers are lost in most HTML versions but are common in [[PDF]s.
