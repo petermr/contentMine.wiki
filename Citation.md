@@ -1,1 +1,1 @@
-A reference to a bibliographic object ([[Article]], Book, Thesis, etc.) from an [[Article]].
+A reference from an [[Article]] to a bibliographic object ([[Article]], Book, Thesis, etc.) .
