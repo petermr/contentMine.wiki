@@ -1,0 +1,1 @@
+An index is a set of machine-follawble links, hopefully with [[Semantics]] created for a [[Document]]. Indexes are normally created for [[Search]] engines but may also add useful [[Semantic|Semantics]] information for humans and machines.
