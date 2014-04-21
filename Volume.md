@@ -1,0 +1,1 @@
+Originally a bound print object representing a useful amount of aggregated [[Article]]s. However some "volumes" ran to ten thousand pages and were bound in smaller chunks. Many publishers used to provide one volume per year, but this is not universal and many have several volumes per year.
