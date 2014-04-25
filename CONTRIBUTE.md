@@ -8,7 +8,7 @@ If you know Wikipedia, for example, you'll know how many individuals can share t
 * **Domain knowledge** (e.g. biology)
 * **Creating tutorials**. If you have learned how to do something, you're the best person to help others.
 * **Finding resources** ([[Open]] software, Open Data, other communities).
-* **Suggesting content to be mined (see [[Mines]])
+* **Suggesting content to be mined** (see [[Mines]])
 * **Editing and checking** (e.g. these wiki pages)
 * **Validating extracted facts**. No mining is 100% but some approaches > 99%. It's valuable to have a precise measure of quality and maybe correct errors.
 * **Blogging** about Content Mining and keeping us informed.
