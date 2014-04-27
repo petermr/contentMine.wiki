@@ -2,7 +2,7 @@ A crawler is a system that automatically navigates around the web, following lin
 
 contentMine needs to index scientific journal articles from any and all publishers. There are two ways this could be achieved:
 
-1. w**Crawling from scratch** - we can use a crawler that automatically navigates publishers' sites, collecting pages.
+1. **Crawling from scratch** - we can use a crawler that automatically navigates publishers' sites, collecting pages.
 2. **Pre-indexed crawling** - we can use existing indices of articles published as sources of the URLs of journal articles.
 
 The path of least resistance to obtaining the data required is probably to rely initially on pre-indexed sources, but design the crawler in such a way that these sources can be switched for full crawling if necessary.
