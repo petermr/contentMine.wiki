@@ -1,3 +1,3 @@
-Michelle is a Cambridge graduate in biology and runs Open Science in the [[Open Knowledge Foundation]]. She also manages and resources the [[Panton Fellowships]]
+With a strong interest in science/publishing policy and community, Michelle supports the Open Science and Open Access working groups at [[Open Knowledge]], where she also manages and works upon a number of projects, including the [[Panton Fellowships]], Free Our Research, and PASTEUR4OA.
 
 Twitter: @MLBrook
