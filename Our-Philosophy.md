@@ -10,4 +10,5 @@ We are inspired by Open communities such as [[Mozilla]], [[Wikipedia]] and [[Ope
 * subject/discipline. You may be interested in [[Chemistry]] or [[Phylogenetic Tree]]s, [[Sequences]] or [[Species]]. 
 * technology. Concentrate on [[OCR]], [[Natural Language Processing]], [[Crawling]], [[Syntax]] or develop your own extraction techniques
 * advocacy and publicity. A major aim is to influence scientists and policy makers to make content [[Open]]
+* community - its growth and practice.
 
