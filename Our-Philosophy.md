@@ -1,0 +1,13 @@
+Our Philosophy
+==============
+
+Our philosophy is to create an Open resource for everyone created by everyone. Ownership and control of knowledge by unaccountable organisations is a major current threat; our strategy is to liberate and protect it.
+The Content Mine is a community and we want you to know that you contribution will remain [[Open]]. We will build safeguards into [[The Content Mine]] to protect against acquisition.
+
+We are inspired by Open communities such as [[Mozilla]], [[Wikipedia]] and [[OpenStreetMap]] all of whom have huge communities and trust in their governance. We are a meritocracy; if you have a great idea for mining content you can go out and do it. We can scale in several directions:
+
+* primary source. Contributors can choose particular journals or institutions/theses to mine from.
+* subject/discipline. You may be interested in [[Chemistry]] or [[Phylogenetic Tree]]s, [[Sequences]] or [[Species]]. 
+* technology. Concentrate on [[OCR]], [[Natural Language Processing]], [[Crawling]], [[Syntax]] or develop your own extraction techniques
+* advocacy and publicity. A major aim is to influence scientists and policy makers to make content [[Open]]
+
