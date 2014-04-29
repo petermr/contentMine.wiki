@@ -6,3 +6,15 @@ Plans
 * **[[Creation of Community]]**
 * **[[Advocacy]]**
 * **[[Events]]**
+
+Current Activities
+========
+
+* [[Richard Smith Unna]] is developing a [[Crawling]] strategy and community.
+* We are developing a scraper for [[PLOSONE]] to be used daily.
+* Initial [[Vistor]]s (analyzers) in:
+  <ul>
+    <li>[[Chemistry]]</li>
+    <li>[[Phylogenetic Tree]]s</li>
+    <li>[[Plot]]s</li>
+  </ul>
