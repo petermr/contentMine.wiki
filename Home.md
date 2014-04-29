@@ -9,7 +9,7 @@ A project, supported by a [[Shuttleworth]] Fellowship to [[Peter Murray-Rust]] t
 See [slides](http://www.slideshare.net/petermurrayrust/the-content-mine-presented-at-uksg)
 
 * [[Who we are]]
-* [[ContentMining]]?
+* [[ContentMining]] and [[Our Philosophy]]
 * [[Plans and Progress]]
 * [[Software]]
 * [[Principles and Practicalities]]
