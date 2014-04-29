@@ -18,4 +18,4 @@ See [slides](http://www.slideshare.net/petermurrayrust/the-content-mine-presente
 
 YOU can [[CONTRIBUTE]].
 
-Here's a list of all topics [[_pages]]
+Here's a [list of all topics](https://github.com/petermr/contentMine/wiki/_pages)
