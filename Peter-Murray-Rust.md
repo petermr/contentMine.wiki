@@ -2,8 +2,6 @@ Peter Murray-Rust
 =================
 ![Wikipedia photo](http://en.wikipedia.org/wiki/File:Peter_Murray-Rust_in_2008.jpg)
 
-![](http://en.wikipedia.org/wiki/File:Peter_Murray-Rust_in_2008.jpg)
-
 PMR has been an academic and industrial chemist (see [Wikipedia entry](http://en.wikipedia.org/wiki/Peter_Murray-Rust)). He has been on the Advisory Council of the Open Knowledge Foundation from the start (2004). He helped to create a number of [[Open]] projects including:
 * The [Blue Obelisk](http://www.blueobelisk.org). This is a community of creators of OpenSource chemical software which has shown that a zero-cost project can generate momentum and recognition (> 200 citations, if you believe in metrics).
 * [SAX](http://www.saxproject.org/sax1-history.html) and XML-DEV. The SAX protocol for XML (which is on almost every computer in the world) was created in 1997 by a group of 100 volunteers on the XML-DEV mailing list and took exactly 1 month.
