@@ -1,0 +1,1 @@
+[Wikipedia](http://wikipedia.org) has become the de facto [[Open]] resource for reference material. Many content mine resources will link to its pages; we are also informed by its model of governance.
