@@ -5,7 +5,7 @@ Our philosophy is to create an Open resource for everyone created by everyone. O
 
 The Content Mine is a community and we want you to know that your contribution will remain [[Open]]. We will build safeguards into [[The Content Mine]] to protect against acquisition.
 
-We are a meritocracy. We are inspired by Open communities such as [[Mozilla]], [[Wikipedia]] and [[OpenStreetMap]] all of whom have huge communities who have developed a trustable governance model.  
+We are a meritocracy. We are inspired by Open communities such as [[Open Knowledge Foundation]], [[Mozilla]], [[Wikipedia]] and [[OpenStreetMap]] all of whom have huge communities who have developed a trustable governance model.  
 
 We can scale in several directions:
 
