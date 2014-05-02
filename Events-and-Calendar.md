@@ -9,10 +9,9 @@ ETD, Leicester (plenary and workshop)
 
 July
 ====
-OKFN Berlin
+OK Berlin http://2014.okfestival.org/
 
 August
 ======
-Wikimania London
-
+Wikimania London http://wikimania2014.wikimedia.org/wiki/Main_Page
 
