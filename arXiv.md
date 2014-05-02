@@ -1,1 +1,1 @@
-A [[Preprint]] server for Physics.
+A [[Preprint]] server that is mostly for Physics. However a limited number of preprints from other subject areas are also occasionally uploaded there e.g. mathematics, computer science, quantitative biology, statistics, and quantitative finance.
