@@ -1,4 +1,4 @@
-(Mozilla)[http://www.mozilla.org/en-US/] has the Mission:
+[Mozilla](http://www.mozilla.org/en-US/) has the Mission:
 
 <quote>Our mission is to promote openness, innovation & opportunity on the Web.
 
