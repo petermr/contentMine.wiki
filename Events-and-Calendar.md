@@ -1,5 +1,5 @@
 We are arranging many events including workshops, hackathons, and presentations. (Details below may change).
-(Draft Workshop Program)[Workshop1]
+[Draft Workshop Program](Workshop1)
 
 2014
 
