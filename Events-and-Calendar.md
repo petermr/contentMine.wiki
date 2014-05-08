@@ -8,7 +8,7 @@ June:
 FWF , Austria
 2014-06-03 PMR and Michelle lecture (FWF sponsored) "Open Science; realising the value of published scientific research"
 
-2014-06-04 Full day (Workshop)[Workshop1] "Content Mining: Can we build an intelligent scientific reader?" Examples from phylogenetics / evolutionary trees.
+2014-06-04 Full day [Workshop](Workshop1) "Content Mining: Can we build an intelligent scientific reader?" Examples from phylogenetics / evolutionary trees.
 
 2014-06-05 Hacker space Vienna
 
