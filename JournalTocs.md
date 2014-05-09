@@ -1,7 +1,7 @@
 JournalTOCs
 ===========
 
-A [service from Herriot-Watt University (UK)](http://www.journaltocs.hw.ac.uk/) which provides regular [TOC](Table Of Content)s. From their site:
+A [service from Herriot-Watt University (UK)](http://www.journaltocs.hw.ac.uk/) which provides regular [TOC](Table Of Contents). From their site:
 
 * JournalTOCs is a Current Awareness Service (CAS) where you can discover the newest papers coming directly from the publishers as soon as they have been published online.
 
