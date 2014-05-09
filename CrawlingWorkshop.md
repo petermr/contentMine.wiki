@@ -7,7 +7,7 @@ Duration: ca 2 hours standalone; 1.5. if part of larger event
 
 Aims:
 
-* Understand how a simple crawler works [[Crawler]].
+* Understand how a simple crawler works, see [[Crawling]].
 * Be aware of [[GoodCrawlingPractice]].
 * Be aware of pre-prepared feeds [[JournalTocs]] and [[DOAJ]].
 * Understand the basis of an [[RSS]] feed.
