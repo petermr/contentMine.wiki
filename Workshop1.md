@@ -5,18 +5,21 @@ Workshop Package #1
 
 The workshop will be suitable for anyone interested in biological science and not frightened of installing and running pre-prepared programs and data. The first event will be limited to 25 participants. The theme is very simple evolutionary biology [Tree of Life]](http://en.wikipedia.org/wiki/Tree_of_life_%28biology%29) and [[http://en.wikipedia.org/wiki/Phylogenetic_tree]] which should be generally familiar to everyone. At least 10,000 trees are computed per year and we'll focus on finding and interpreting them.
 
-NOTE: We will explain everything you don't understand! And you aren't expected to **write** software (unless you want to).
+NOTE: We will explain everything you don't understand! And you aren't expected to **write** software (unless you want to). Since the subject is evolutionary trees, we'll start with a few minutes getting you [to create one](Computing Phylogenies) for your favourite animals.
 
 The aim is to :
 
 * introduce the idea of Content Mining
 * become familiar with a prepared package (AMI) for 
- - [[Crawling]]
- - [[Scraping]]
- - [[Extracting content]]
- - [[Phylogenetic Tree]]s
-* introduce methods for processing scientific papers.
-* high performance data extraction especially Computer Vision for science.  
+ - [[Crawling]] see [[CrawlingWorkshop]]
+ - [[Scraping]] see [[ScrapingWorkshop]]
+ - [[Extracting content]] see [[ExtractingWorkshop]]
+ - [[Phylogenetic Tree]]s see [[PhylogeneticWorkshop]]
+* introduce methods (all pre-prepared) for processing scientific papers.
+  - data extraction from images [[ComputerVisionForScience]].
+  - data extraction from [[NaturalLanguageProcessing]]  
+  - data extraction from [[Table]]s
+  
 
 We will provide:
 (a) crawlers to create a daily feed (e.g. on PLoSONE)
@@ -27,7 +30,7 @@ We will provide:
 We will also explain the background including the concept of Open, licensing aspects and crawling etiquette. We shall then form into small groups, with a deliberate mixture of skills and work through the following prep-prepared tasks:
 
 * deploy crawlers for a subset of the literature, Each group may take different targets to avoid hitting servers too hard.
-* deploy scrapers to retrieve, fulltext, XML, epub and supplemental infomation files
+* deploy scrapers to retrieve, fulltext, XML, epub and supplemental information files
 * use regexes to extract facts from scraped material. 
 * retrieve semantic information from simple graphs, chemistry and phylogenetic trees
 
