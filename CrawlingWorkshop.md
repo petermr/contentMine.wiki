@@ -12,5 +12,8 @@ Aims:
 * Be aware of pre-prepared feeds [[JournalTocs]] and [[DOAJ]].
 * Understand the basis of an [[RSS Feed]].
 * Devise a strategy for crawling a friendly journal , e.g. [[PLoSONE]], [[BMC]] journals.
+
+Exercises
+
 * Run a simple limited crawl on a pre-selected journal
 * analyse results with a bibliographic visualizer.
