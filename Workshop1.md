@@ -1,7 +1,9 @@
-Workshop Package #1 
+Content Mining Workshop Package #1 
 ===================
 
-**Hands-on Workshop** "Can we build an intelligent scientific reader?"
+**one day Hands-on Workshop** 
+
+"Mining the literature for evolutionary trees"
 
 The workshop will be suitable for anyone interested in biological science and not frightened of installing and running pre-prepared programs and data. The first event will be limited to 25 participants. The theme is very simple evolutionary biology [Tree of Life]](http://en.wikipedia.org/wiki/Tree_of_life_%28biology%29) and [[http://en.wikipedia.org/wiki/Phylogenetic_tree]] which should be generally familiar to everyone. At least 10,000 trees are computed per year and we'll focus on finding and interpreting them.
 
