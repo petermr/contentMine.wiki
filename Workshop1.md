@@ -11,7 +11,7 @@ NOTE: We will explain everything you don't understand! And you aren't expected t
 
 The aim is to :
 
-* introduce the idea of Content Mining
+* introduce the idea of Content Mining (start with a manual [[DocumentAnalysis]] task)
 * become familiar with a prepared package (AMI) for 
  - [[Crawling]] see [[CrawlingWorkshop]]
  - [[Scraping]] see [[ScrapingWorkshop]]
@@ -39,4 +39,3 @@ We will also explain the background including the concept of Open, licensing asp
 There is considerable scope for groups to develop their own extensions - e.g. regexes for other categories (licensing, grant numbers, institutions, etc.) We'll also discuss the way in which the system might be further developed.
 
 All software, materials and data are completely Open (Apache2, CC-BY, CC0).
-
