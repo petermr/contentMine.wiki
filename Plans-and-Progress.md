@@ -6,6 +6,7 @@ Plans
 * **[[Creation of Community]]**
 * **[[Advocacy]]**
 * **[[Events]]**
+* **[[OpenNotebook]]
 
 Current Activities
 ========
