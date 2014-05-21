@@ -11,5 +11,5 @@ Each member takes a different colour pen and a different discipline. For example
 * **species**. Red pen. Mark up all species on the pages. Include the exact extent of each word/s and only mark the first occurrence. Find the most important species and look it up in Wikipedia. Write down in human language rule(s) for a machine to use. 
 * **dates**. Blue pen. Mark up all dates in the main text of the paper and the date of publication. Don't include dates in references/citations. Create general 
 * **geo-locations**. Green pen. Mark up all geo-locations (places or regions). Are there any which can't be found in Wikipedia? What would a machine do?
-* **chemicals**. Yellow pen. You don't have to know what these *are*, simply to recognise them. How easy is it to interpret them? (Use [[Pubchem]]).
+* **chemicals**. Yellow pen. You don't have to know what these *are*, simply to recognise them. How easy is it to interpret them? (Use [[PubChem]]).
 
