@@ -1,6 +1,6 @@
 #PubChem
 
-[Wikipedia](http://wikipedia.en.org/PubChem)
+[Wikipedia](http://en.wikipedia.org/PubChem)
 
 An [[Open]] collection of information on millions of chemicals, created by the NIH: [website](http://pubchem.ncbi.nlm.nih.gov). Information is contributed by individuals, chemical suppliers, publishers, etc. 
 
