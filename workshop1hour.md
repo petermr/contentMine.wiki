@@ -1,7 +1,17 @@
  # 1 hour hands-on workshop
 
-* Paper markup exercise. give participants a hands on [] paper markup exercise 
-* demonstrate *some* crawling. This could be online, primarily demo'ed by me or links to existing resources. [RSU]. This needs to be fleshed out for Vienna
-* demonstrate some scraping. [RM] Maybe a manual exploration by the delegates of what they can find on a single article site (e.g. PDF, XML, HTML, etc. ). 
-* get the delegates to run a simple visitor for species and create a few simple terms/regexes for the concepts they have found in the first exercise.
+Why is content-mining important?
+
+* world spends 400 Billion USD on publicly funded [[STEM]] research. This is probably worth 1 trillion USD.
+* much communicated by [[Articles]] (2 million/year?). (Also patents, training people, technology) so research per article ca 200,000 USD.
+* 2% of research funding on publication, so 15 Billion USD /year, 5000 USD per article.
+
+**Closed Access means people die** (PMR, 2011). Also destroys innovation (SMEs), re-use in education, planning and decision making.
+
+* Paper markup exercise (marker pens) [[Extraction]]
+* demo of semantic content 
+* Crawling workshop.
+* Scraping Workshop 
+* Extraction
+
 
