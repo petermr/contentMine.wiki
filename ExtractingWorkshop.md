@@ -2,7 +2,7 @@
 
 Workshop in two parts:
 
-## "paper- and human web-based" 
+## "paper-based" 
 
 Divide into groups of 6.
 
