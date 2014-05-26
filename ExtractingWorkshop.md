@@ -25,8 +25,9 @@ Each person to select a different pen, and work on separate page and then pass p
 * Each person should articulate HOW they decided on each entity.
 * Does the same entity always occur in the same syntactic form?
 
-* LATER we'll try to encode the rules for a machine.
-* LATER we'll get you (or demonstrator) to run a demo for finding species automatically
+LATER:
+* we'll try to encode the rules for a machine.
+* we'll get you (or demonstrator) to run a demo for finding species automatically
 
 =================================================
 
