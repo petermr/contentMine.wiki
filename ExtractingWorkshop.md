@@ -8,10 +8,10 @@ Divide into groups of 6.
 
 Participants are given paper copies (as separated sheets) of [[Open Access]] articles:
 
-* [Evolution of Lions in Africa](http://www.biomedcentral.com/1471-2148/14/70) (m
-* [Metabolism by Fungi](http://www.mdpi.com/2218-1989/2/1/39)
+* [Evolution of Lions in Africa](http://www.biomedcentral.com/1471-2148/14/70) (10 separated pages)
+* [Metabolism by Fungi](http://www.mdpi.com/2218-1989/2/1/39) (3-4 chosen pages)
 
-Using coloured pens highlight - as precisely as possible - components/terms/phrases in the article relating to:
+Using coloured pens highlight - as precisely as possible - "entities" (terms/phrases) in the article relating to:
 
 * species YELLOW
 * places ORANGE
@@ -21,6 +21,12 @@ Using coloured pens highlight - as precisely as possible - components/terms/phra
 * rights, licences, ownership PURPLE
 
 Each person to select a different pen, and work on separate page and then pass pages round
+
+* Each person should articulate HOW they decided on each entity.
+* Does the same entity always occur in the same syntactic form?
+
+* LATER we'll try to encode the rules for a machine.
+* LATER we'll get you (or demonstrator) to run a demo for finding species automatically
 
 =================================================
 
