@@ -43,7 +43,7 @@ All software, materials and data are completely Open (Apache2, CC-BY, CC0).
 ### some tasks at 2014-05-22
 
 
-2014-05-27 Tuesday (in Budapest). DogFood session - 75 mins. I would like to:
+2014-05-27 Tuesday (in Budapest). 1-hour workshop ("DogFood") session - 75 mins. I would like to:
 
 * give participants a hands on paper markup exercise (need interesting and easy papers  about species/places/dates from BMC or PLoS). I'll do the rest * [ALL]
 * demonstrate *some* crawling. This could be online, primarily demo'ed by me or links to existing resources. [RSU]. This needs to be fleshed out for Vienna
