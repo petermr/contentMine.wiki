@@ -1,7 +1,13 @@
-Workshop on Crawling
+Workshop on Scraping
 ====================
 
 Note: This may be a standalone workshop or part of a larger event.
+
+## short workshop
+
+[Quickscrape for demo](https://github.com/ContentMine/quickscrape/blob/master/README.md) (For geeks)
+
+## long workshop
 
 Duration: ca 2 hours standalone; 1.5. if part of larger event
 
