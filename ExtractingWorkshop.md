@@ -25,9 +25,15 @@ Each person to select a different pen, and work on separate page and then pass p
 * Each person should articulate HOW they decided on each entity.
 * Does the same entity always occur in the same syntactic form?
 
+=================================================
+
 LATER:
 * we'll try to encode the rules for a machine.
 * we'll get you (or demonstrator) to run a demo for finding species automatically
+
+## sample of chemistry
+
+The [[XHTML2STM]] example of [[Chemistry]] can be seen [here](https://bitbucket.org/petermr/xhtml2stm-dev/wiki/Home). It takes a dumb (paper) representation of an 10 step chemistry reaction and animates it in SVG. Chrome and Firefox work well.
 
 =================================================
 
