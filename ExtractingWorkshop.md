@@ -1,5 +1,7 @@
 # Workshop Session on extracting Facts
 
+[back to workshop](https://github.com/petermr/contentMine/wiki/workshop1hour)
+
 Workshop in two parts:
 
 ## "paper-based" 
