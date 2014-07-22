@@ -11,6 +11,6 @@ We can scale in several directions:
 
 * **primary source**. Contributors can choose particular journals or institutions/theses to mine from.
 * **subject/discipline**. You may be interested in [[Chemistry]] or [[Phylogenetic Tree]]s, [[Sequence]]s or [[Species]]. 
-* **technolog**y. Concentrate on [[OCR]], [[Natural Language Processing]], [[Crawling]], [[Syntax]] or develop your own extraction techniques
+* **technology**. Concentrate on [[OCR]], [[Natural Language Processing]], [[Crawling]], [[Syntax]] or develop your own extraction techniques
 * **advocacy and publicity**. A major aim is to influence scientists and policy makers to make content [[Open]]
 * **community** - its growth and practice.
