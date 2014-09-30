@@ -2,6 +2,7 @@ This page collects suggestions about materials to be mined. Feel free to add you
 
 ## Suggestions
 * **Research proposals** as listed [here](http://jabberwocky.weecology.org/2012/08/10/a-list-of-publicly-available-grant-proposals-in-the-biological-sciences/) and [here](http://www.math.rutgers.edu/~zeilberg/Opinion117Appendix.html)
+* PhD theses
 
 
 ## To do
